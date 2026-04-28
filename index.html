@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE ANIMAL | Biological Instinct Index</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="vignette-overlay"></div>
+    <div class="container">
+        
+        <div id="landing-page" class="view active fade-in">
+            <div class="claw-mark"></div>
+            <h1 class="title">THE ANIMAL</h1>
+            <p class="subtitle">BIOLOGICAL INSTINCT & SURVIVAL INDEX</p>
+            
+            <div class="flesh-box">
+                <p>We are bypassing your intellect. This is an interrogation of your nervous system.</p>
+                <p>We measure the primal hardware running beneath your social programming across six evolutionary vectors: <strong>Aggression</strong> (combat), <strong>Vigilance</strong> (paranoia), <strong>Appetite</strong> (consumption), <strong>Territoriality</strong> (guarding space), <strong>Nurture</strong> (pack loyalty), and <strong>Fear</strong> (flight response).</p>
+                <p>When the rules of the grid collapse, what kind of creature is left in the dark? Enter the enclosure.</p>
+            </div>
+
+            <button id="start-btn" class="btn primary-btn">OPEN THE CAGE</button>
+        </div>
+
+        <div id="quiz-page" class="view">
+            <div class="progress-tracker">
+                <span id="question-number" class="mono-text">STIMULUS 1 OF 30</span>
+                <div class="progress-bar-bg"><div id="progress-fill"></div></div>
+            </div>
+            
+            <div class="q-container">
+                <p id="question-text">Loading...</p>
+            </div>
+            
+            <div class="options options-grid">
+                <button class="btn ans-btn" onclick="app.vote(1.0)">INSTINCTUAL</button>
+                <button class="btn ans-btn" onclick="app.vote(0.5)">FREQUENT</button>
+                <button class="btn ans-btn" onclick="app.vote(-0.5)">UNLIKELY</button>
+                <button class="btn ans-btn" onclick="app.vote(-1.0)">UNNATURAL</button>
+            </div>
+        </div>
+
+        <div id="results-page" class="view">
+            <h2 class="results-header">SPECIES IDENTIFIED</h2>
+            
+            <div class="results-layout">
+                <div class="visual-panel">
+                    <canvas id="animal-canvas" width="350" height="350"></canvas>
+                    <div class="pulse-glow"></div>
+                </div>
+
+                <div class="data-panel">
+                    <h3 id="res-arch">The Archetype</h3>
+                    <p id="res-quote" class="quote-text">"Quote goes here."</p>
+                    
+                    <div class="flesh-box">
+                        <p id="res-desc">Description</p>
+                    </div>
+
+                    <div class="vector-bars">
+                        <h4 class="mono-text highlight">BIOMETRIC READINGS</h4>
+                        <div id="bar-container"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="restart-btn" class="btn secondary-btn">RETURN TO THE WILD</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
